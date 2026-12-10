@@ -1,0 +1,133 @@
+environmental_GCA_003148385.1	Adherence	3
+environmental_GCA_003148385.1	Biofilm	3
+environmental_GCA_003148385.1	Effector delivery system	5
+environmental_GCA_003148385.1	Enzyme	1
+environmental_GCA_003148385.1	Exotoxin	1
+environmental_GCA_003148385.1	Immune modulation	27
+environmental_GCA_003148385.1	Invasion	1
+environmental_GCA_003148385.1	Motility	1
+environmental_GCA_003148385.1	Nutritional/Metabolic factor	6
+environmental_GCA_003148385.1	Others	1
+environmental_GCA_003148385.1	Regulation	1
+environmental_GCA_003148385.1	Stress survival	6
+environmental_GCA_003344925.1	Adherence	2
+environmental_GCA_003344925.1	Biofilm	1
+environmental_GCA_003344925.1	Effector delivery system	5
+environmental_GCA_003344925.1	Exotoxin	1
+environmental_GCA_003344925.1	Immune modulation	20
+environmental_GCA_003344925.1	Invasion	1
+environmental_GCA_003344925.1	Motility	2
+environmental_GCA_003344925.1	Nutritional/Metabolic factor	7
+environmental_GCA_003344925.1	Regulation	1
+environmental_GCA_003344925.1	Stress survival	6
+environmental_GCA_026870155.3	Adherence	2
+environmental_GCA_026870155.3	Biofilm	1
+environmental_GCA_026870155.3	Effector delivery system	7
+environmental_GCA_026870155.3	Enzyme	1
+environmental_GCA_026870155.3	Exotoxin	1
+environmental_GCA_026870155.3	Immune modulation	32
+environmental_GCA_026870155.3	Invasion	1
+environmental_GCA_026870155.3	Motility	6
+environmental_GCA_026870155.3	Nutritional/Metabolic factor	7
+environmental_GCA_026870155.3	Regulation	1
+environmental_GCA_026870155.3	Stress survival	6
+environmental_GCA_030505355.1	Adherence	4
+environmental_GCA_030505355.1	Biofilm	1
+environmental_GCA_030505355.1	Effector delivery system	21
+environmental_GCA_030505355.1	Enzyme	2
+environmental_GCA_030505355.1	Exotoxin	2
+environmental_GCA_030505355.1	Immune modulation	27
+environmental_GCA_030505355.1	Motility	5
+environmental_GCA_030505355.1	Nutritional/Metabolic factor	8
+environmental_GCA_030505355.1	Others	1
+environmental_GCA_030505355.1	Regulation	2
+environmental_GCA_030505355.1	Stress survival	9
+environmental_GCA_034479105.1	Adherence	3
+environmental_GCA_034479105.1	Biofilm	2
+environmental_GCA_034479105.1	Effector delivery system	10
+environmental_GCA_034479105.1	Enzyme	6
+environmental_GCA_034479105.1	Exotoxin	2
+environmental_GCA_034479105.1	Immune modulation	29
+environmental_GCA_034479105.1	Motility	3
+environmental_GCA_034479105.1	Nutritional/Metabolic factor	8
+environmental_GCA_034479105.1	Others	1
+environmental_GCA_034479105.1	Post-translational modification	1
+environmental_GCA_034479105.1	Regulation	2
+environmental_GCA_034479105.1	Stress survival	7
+environmental_GCA_057180085.1	Adherence	3
+environmental_GCA_057180085.1	Effector delivery system	6
+environmental_GCA_057180085.1	Enzyme	1
+environmental_GCA_057180085.1	Exotoxin	1
+environmental_GCA_057180085.1	Immune modulation	32
+environmental_GCA_057180085.1	Motility	4
+environmental_GCA_057180085.1	Nutritional/Metabolic factor	10
+environmental_GCA_057180085.1	Others	1
+environmental_GCA_057180085.1	Regulation	1
+environmental_GCA_057180085.1	Stress survival	7
+pathogenic_GCA_000754365.1	Adherence	4
+pathogenic_GCA_000754365.1	Biofilm	1
+pathogenic_GCA_000754365.1	Effector delivery system	6
+pathogenic_GCA_000754365.1	Exotoxin	2
+pathogenic_GCA_000754365.1	Immune modulation	29
+pathogenic_GCA_000754365.1	Motility	2
+pathogenic_GCA_000754365.1	Nutritional/Metabolic factor	7
+pathogenic_GCA_000754365.1	Post-translational modification	1
+pathogenic_GCA_000754365.1	Regulation	1
+pathogenic_GCA_000754365.1	Stress survival	6
+pathogenic_GCA_001677395.1	Adherence	3
+pathogenic_GCA_001677395.1	Antimicrobial activity/Competitive advantage	1
+pathogenic_GCA_001677395.1	Biofilm	1
+pathogenic_GCA_001677395.1	Effector delivery system	9
+pathogenic_GCA_001677395.1	Enzyme	1
+pathogenic_GCA_001677395.1	Exotoxin	3
+pathogenic_GCA_001677395.1	Immune modulation	22
+pathogenic_GCA_001677395.1	Invasion	1
+pathogenic_GCA_001677395.1	Motility	1
+pathogenic_GCA_001677395.1	Nutritional/Metabolic factor	8
+pathogenic_GCA_001677395.1	Regulation	1
+pathogenic_GCA_001677395.1	Stress survival	8
+pathogenic_GCA_041902285.1	Adherence	5
+pathogenic_GCA_041902285.1	Biofilm	2
+pathogenic_GCA_041902285.1	Effector delivery system	17
+pathogenic_GCA_041902285.1	Enzyme	2
+pathogenic_GCA_041902285.1	Exotoxin	2
+pathogenic_GCA_041902285.1	Immune modulation	31
+pathogenic_GCA_041902285.1	Motility	3
+pathogenic_GCA_041902285.1	Nutritional/Metabolic factor	9
+pathogenic_GCA_041902285.1	Others	2
+pathogenic_GCA_041902285.1	Regulation	3
+pathogenic_GCA_041902285.1	Stress survival	6
+pathogenic_GCA_045055305.1	Adherence	2
+pathogenic_GCA_045055305.1	Antimicrobial activity/Competitive advantage	1
+pathogenic_GCA_045055305.1	Effector delivery system	8
+pathogenic_GCA_045055305.1	Enzyme	1
+pathogenic_GCA_045055305.1	Exotoxin	2
+pathogenic_GCA_045055305.1	Immune modulation	22
+pathogenic_GCA_045055305.1	Invasion	1
+pathogenic_GCA_045055305.1	Motility	2
+pathogenic_GCA_045055305.1	Nutritional/Metabolic factor	8
+pathogenic_GCA_045055305.1	Regulation	1
+pathogenic_GCA_045055305.1	Stress survival	8
+pathogenic_GCA_045055375.1	Adherence	2
+pathogenic_GCA_045055375.1	Antimicrobial activity/Competitive advantage	1
+pathogenic_GCA_045055375.1	Biofilm	1
+pathogenic_GCA_045055375.1	Effector delivery system	8
+pathogenic_GCA_045055375.1	Enzyme	1
+pathogenic_GCA_045055375.1	Exotoxin	3
+pathogenic_GCA_045055375.1	Immune modulation	24
+pathogenic_GCA_045055375.1	Invasion	1
+pathogenic_GCA_045055375.1	Motility	1
+pathogenic_GCA_045055375.1	Nutritional/Metabolic factor	7
+pathogenic_GCA_045055375.1	Regulation	1
+pathogenic_GCA_045055375.1	Stress survival	8
+pathogenic_GCA_045055595.1	Adherence	2
+pathogenic_GCA_045055595.1	Antimicrobial activity/Competitive advantage	1
+pathogenic_GCA_045055595.1	Effector delivery system	9
+pathogenic_GCA_045055595.1	Enzyme	1
+pathogenic_GCA_045055595.1	Exotoxin	2
+pathogenic_GCA_045055595.1	Immune modulation	24
+pathogenic_GCA_045055595.1	Invasion	1
+pathogenic_GCA_045055595.1	Motility	2
+pathogenic_GCA_045055595.1	Nutritional/Metabolic factor	7
+pathogenic_GCA_045055595.1	Regulation	1
+pathogenic_GCA_045055595.1	Stress survival	8

@@ -1,0 +1,13 @@
+Name	Completeness	Contamination	Completeness_Model_Used	Translation_Table_Used	Coding_Density	Contig_N50	Average_Gene_Length	Genome_Size	GC_Content	Total_Coding_Sequences	Total_Contigs	Max_Contig_Length	Additional_Notes
+environmental_GCA_003148385.1_ASM314838v1_genomic	99.99	0.91	Neural Network (Specific Model)	11	0.914	3441304	319.8310502283105	3441304	0.35	3285	1	3441304	None
+environmental_GCA_003344925.1_ASM334492v1_genomic	99.9	0.05	Neural Network (Specific Model)	11	0.913	2970356	340.8824858757062	2970356	0.35	2655	1	2970356	None
+environmental_GCA_026870155.3_ASM2687015v3_genomic	100.0	0.04	Neural Network (Specific Model)	11	0.872	5315960	348.3422592259226	5319561	0.35	4444	2	5315960	None
+environmental_GCA_030505355.1_ASM3050535v1_genomic	99.97	0.53	Neural Network (Specific Model)	11	0.877	5936092	350.7502523722996	5936092	0.34	4953	1	5936092	None
+environmental_GCA_034479105.1_ASM3447910v1_genomic	100.0	0.2	Neural Network (Specific Model)	11	0.881	6096850	344.5437584150798	6096850	0.34	5199	1	6096850	None
+environmental_GCA_057180085.1_ASM5718008v1_genomic	99.99	0.0	Neural Network (Specific Model)	11	0.869	3792557	337.95391705069125	3792557	0.34	3255	1	3792557	None
+pathogenic_GCA_000754365.1_ASM75436v1_genomic	100.0	0.04	Neural Network (Specific Model)	11	0.869	2835130	330.7308930008045	2835130	0.33	2486	1	2835130	None
+pathogenic_GCA_001677395.1_ASM167739v1_genomic	100.0	0.11	Neural Network (Specific Model)	11	0.864	3171081	336.2511029411765	3171081	0.32	2720	1	3171081	None
+pathogenic_GCA_041902285.1_ASM4190228v1_genomic	100.0	0.02	Neural Network (Specific Model)	11	0.874	5688548	363.6328947368421	5688548	0.35	4560	1	5688548	None
+pathogenic_GCA_045055305.1_KCRT2007_genomic	100.0	0.23	Neural Network (Specific Model)	11	0.861	82536	332.7440660474716	3367176	0.31	2907	150	197179	None
+pathogenic_GCA_045055375.1_ASM4505537v1_genomic	100.0	0.18	Neural Network (Specific Model)	11	0.876	153773	328.4349701393497	3384607	0.3	3014	75	248195	None
+pathogenic_GCA_045055595.1_ASM4505559v1_genomic	100.0	0.17	Neural Network (Specific Model)	11	0.865	116749	329.31261359505635	3137070	0.31	2751	93	236073	None

@@ -1,0 +1,21 @@
+# Genome sequences — download from NCBI using data/accessions.txt
+genomes/
+*.fna
+*.faa
+*.gff3
+*.gbff
+
+# Reference databases (several GB)
+databases/
+
+# Tool output folders — regenerate with the scripts
+bakta_results/
+checkm2_results/
+orthofinder_results/
+panaroo_results/
+vfdb_results/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*~

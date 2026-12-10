@@ -1,0 +1,60 @@
+Number of species	12
+Number of genes	42000
+Number of genes in orthogroups	38118
+Number of unassigned genes	3882
+Percentage of genes in orthogroups	90.8
+Percentage of unassigned genes	9.2
+Number of orthogroups	5216
+Number of species-specific orthogroups	182
+Number of genes in species-specific orthogroups	496
+Percentage of genes in species-specific orthogroups	1.2
+Mean orthogroup size	7.3
+Median orthogroup size	6.0
+G50 (assigned genes)	12
+G50 (all genes)	11
+O50 (assigned genes)	1398
+O50 (all genes)	1565
+Number of orthogroups with all species present	1233
+Number of single-copy orthogroups	1023
+Date	2026-12-03
+Orthogroups file	Orthogroups.tsv
+Unassigned genes file	Orthogroups_UnassignedGenes.tsv
+Per-species statistics	Statistics_PerSpecies.tsv
+Overall statistics	Statistics_Overall.tsv
+Orthogroups shared between species	Orthogroups_SpeciesOverlaps.tsv
+
+Average number of genes per-species in orthogroup	Number of orthogroups	Percentage of orthogroups	Number of genes	Percentage of genes
+<1	3714	71.2	17801	46.7
+'1	1448	27.8	18517	48.6
+'2	43	0.8	1213	3.2
+'3	5	0.1	195	0.5
+'4	5	0.1	281	0.7
+'5	0	0.0	0	0.0
+'6	0	0.0	0	0.0
+'7	0	0.0	0	0.0
+'8	0	0.0	0	0.0
+'9	1	0.0	111	0.3
+'10	0	0.0	0	0.0
+11-15	0	0.0	0	0.0
+16-20	0	0.0	0	0.0
+21-50	0	0.0	0	0.0
+51-100	0	0.0	0	0.0
+101-150	0	0.0	0	0.0
+151-200	0	0.0	0	0.0
+201-500	0	0.0	0	0.0
+501-1000	0	0.0	0	0.0
+'1001+	0	0.0	0	0.0
+
+Number of species in orthogroup	Number of orthogroups
+1	182
+2	1021
+3	681
+4	526
+5	414
+6	261
+7	250
+8	172
+9	164
+10	120
+11	192
+12	1233
